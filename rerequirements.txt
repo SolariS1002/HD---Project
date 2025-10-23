@@ -1,0 +1,7 @@
+apache-airflow==3.0.2
+apache-airflow-providers-postgres
+psycopg2-binary
+pandas
+pendulum
+python-dateutil
+
